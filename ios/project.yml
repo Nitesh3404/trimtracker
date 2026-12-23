@@ -1,0 +1,36 @@
+name: TrimTrack
+options:
+  bundleIdPrefix: com.trimtrack
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.4"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    PRODUCT_NAME: TrimTrack
+    PRODUCT_BUNDLE_IDENTIFIER: com.trimtrack.app
+    MARKETING_VERSION: 1.3.0
+    CURRENT_PROJECT_VERSION: 4
+    SWIFT_VERSION: 5.9
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_STRICT_CONCURRENCY: minimal
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  TrimTrack:
+    type: application
+    platform: iOS
+    sources:
+      - path: TrimTrack
+    resources:
+      - path: TrimTrack/PrivacyInfo.xcprivacy
+    info:
+      path: TrimTrack/Info.plist
+    settings:
+      base:
+        INFOPLIST_FILE: TrimTrack/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

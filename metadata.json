@@ -1,0 +1,8 @@
+{
+  "name": "Remix TrimTrack",
+  "description": "TrimTrack – Fresh Looks. Perfect Timing. Premium forest green and warm ivory smart barber \u0026 customer management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
